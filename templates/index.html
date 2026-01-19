@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Breast Cancer Prediction System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Breast Cancer Diagnostic Tool</h2>
+        <p style="font-size: 0.8em; color: #888; text-align: center;">Educational Purposes Only</p>
+        
+        <form action="/predict" method="post">
+            <div class="form-group">
+                <label>Radius Mean (6.0 - 30.0):</label>
+                <input type="number" name="radius_mean" step="0.001" min="6" max="30" required>
+            </div>
+            <div class="form-group">
+                <label>Texture Mean (9.0 - 40.0):</label>
+                <input type="number" name="texture_mean" step="0.001" min="9" max="40" required>
+            </div>
+            <div class="form-group">
+                <label>Perimeter Mean (40.0 - 190.0):</label>
+                <input type="number" name="perimeter_mean" step="0.001" min="40" max="190" required>
+            </div>
+            <div class="form-group">
+                <label>Area Mean (140.0 - 2500.0):</label>
+                <input type="number" name="area_mean" step="0.1" min="140" max="2500" required>
+            </div>
+            <div class="form-group">
+                <label>Smoothness Mean (0.05 - 0.2):</label>
+                <input type="number" name="smoothness_mean" step="0.00001" min="0.05" max="0.2" required>
+            </div>
+            <button type="submit">Predict Diagnosis</button>
+        </form>
+
+        {% if prediction_text %}
+        <div class="result">
+            {{ prediction_text }}
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
