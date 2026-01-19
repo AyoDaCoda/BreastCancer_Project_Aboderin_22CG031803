@@ -1,0 +1,7 @@
+Name: Aboderin Ayomide Motunrayo
+Matric Number: 22CG031803
+Machine Learning Algorithm Used: Logistic Regression (within a Pipeline)
+Model persistence method used: Joblib
+Dataset Source: Breast Cancer Wisconsin (Diagnostic) Dataset (Kaggle)
+Live URL of the hosted application: https://breast-cancer-predictor-aboderin.onrender.com
+GitHub repository link: https://github.com/AyoDaCoda/BreastCancer_Project_Aboderin_22CG031803
